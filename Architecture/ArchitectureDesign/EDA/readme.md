@@ -14,7 +14,7 @@ MSA에서 서비스를 나누면 서비스 간 결합과 데이터 정합성 문
 | 02 | [이벤트 활용 패턴](./02-event-patterns.md) | 이벤트는 어떤 목적으로 쓰이는가? (Fowler의 4가지 분류) | [ ] |
 | 03 | [메시지 브로커](./03-broker.md) | Pub/Sub와 Queue는 무엇이 다르고, Kafka는 어떻게 동작하는가? | [ ] |
 | 04 | [전달 보장](./04-delivery-semantics.md) | 메시지가 중복되거나 순서가 바뀌면 어떻게 대응하는가? | [ ] |
-| 05 | [Transactional Outbox](./05-outbox.md) | DB 저장과 이벤트 발행을 어떻게 원자적으로 묶는가? | [ ] |
+| 05 | [Transactional Outbox](./05-outbox.md) | DB 저장과 이벤트 발행을 어떻게 원자적으로 묶는가? | [x] |
 | 06 | [Event Sourcing](./06-event-sourcing.md) | 상태 대신 이벤트를 저장하면 무엇이 달라지는가? | [ ] |
 | 07 | [CQRS](./07-cqrs.md) | 쓰기 모델과 읽기 모델을 왜 나누는가? | [ ] |
 | 08 | [스키마 진화](./08-schema-evolution.md) | 이벤트 형식이 바뀌면 기존 구독자는 어떻게 되는가? | [ ] |

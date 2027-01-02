@@ -26,7 +26,7 @@
 
 1. MSA 01 → 02 (완료)
 2. MSA 04 데이터 관리: DB 공유와 기준 저장소 불일치 (완료)
-3. EDA 05 Transactional Outbox → EDA 04 전달 보장: 최종 일관성
+3. EDA 05 Transactional Outbox (완료) → EDA 04 전달 보장: 최종 일관성
 4. MSA 05 Saga: 콜백을 기다리는 시간적 결합
 5. 나머지는 번호 순서대로 (MSA 03, 06~09, EDA 01~03, 06~08)
 
